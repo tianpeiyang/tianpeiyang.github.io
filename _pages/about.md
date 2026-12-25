@@ -27,7 +27,7 @@ I am currently serving as a reviewer for JMLR, TPAMI, TNNLS, TMLR, MACH, JMLC, I
 </li>
 <li class="home-news__item">
   <time class="home-news__date" datetime="2026-11">Nov 2026</time>
-  <div class="home-news__body">One paper (Divergence-Driven Entropy Regularization for Continuous Flow Policies in Reinforcement Learning) has been accepted by AAAI 2027 for a poster presentation in Montréal!</div>
+  <div class="home-news__body">One paper (Divergence-Driven Entropy Regularization for Continuous Flow Policies in Reinforcement Learning) has been accepted by AAAI 2027!</div>
 </li>
 <li class="home-news__item">
   <time class="home-news__date" datetime="2026-09">Sep 2026</time>
@@ -35,45 +35,45 @@ I am currently serving as a reviewer for JMLR, TPAMI, TNNLS, TMLR, MACH, JMLC, I
 </li>
 <li class="home-news__item">
   <time class="home-news__date" datetime="2026-08">Aug 2026</time>
-  <div class="home-news__body">One paper (The Evolutionary Trajectory of Medical Multi-Agent Systems: A Survey) has been accepted by EMNLP 2026!</div>
+  <div class="home-news__body">One paper (<a href="https://aclanthology.org/2026.findings-emnlp.1210/">The Evolutionary Trajectory of Medical Multi-Agent Systems: A Survey</a>) has been accepted by EMNLP 2026!</div>
 </li>
 <li class="home-news__item">
   <time class="home-news__date" datetime="2026-04">Apr 2026</time>
-  <div class="home-news__body">Two papers (Thinking-Based Non-Thinking: Solving the Reward Hacking Problem in Training Hybrid Reasoning Models via Reinforcement Learning, MDTeamGPT: Mitigating Context Collapse and Enabling Self-Evolution in Medical Multi-Agent Reasoning) have been accepted by ACL 2026!</div>
+  <div class="home-news__body">Two papers (<a href="https://aclanthology.org/2026.acl-long.2122/">Thinking-Based Non-Thinking: Solving the Reward Hacking Problem in Training Hybrid Reasoning Models via Reinforcement Learning</a>, <a href="https://aclanthology.org/2026.findings-acl.1427/">MDTeamGPT: Mitigating Context Collapse and Enabling Self-Evolution in Medical Multi-Agent Reasoning</a>) have been accepted by ACL 2026!</div>
 </li>
 <li class="home-news__item">
   <time class="home-news__date" datetime="2026-01">Jan 2026</time>
-  <div class="home-news__body">One paper (SafeDialBench: A Fine-Grained Safety Evaluation Benchmark for Large Language Models in Multi-Turn Dialogues with Diverse Jailbreak Attacks) has been accepted by ICLR 2026!</div>
+  <div class="home-news__body">One paper (<a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/cbd213baf0ad155f460ddee93f31d5ee-Abstract-Conference.html">SafeDialBench: A Fine-Grained Safety Evaluation Benchmark for Large Language Models in Multi-Turn Dialogues with Diverse Jailbreak Attacks</a>) has been accepted by ICLR 2026!</div>
 </li>
 </ul>
 <h2 class="home-news__year">2025</h2>
 <ul class="home-news__list">
 <li class="home-news__item">
   <time class="home-news__date" datetime="2025-11">Nov 2025</time>
-  <div class="home-news__body">Two papers (Faster Game Solving via Asymmetry of Step Sizes, Causality-Aware Efficient Exploration for Cooperative Multi-Agent Reinforcement Learning) have been accepted by AAAI 2026!</div>
+  <div class="home-news__body">Two papers (<a href="https://doi.org/10.1609/aaai.v40i20.38766">Faster Game Solving via Asymmetry of Step Sizes</a>, <a href="https://doi.org/10.1609/aaai.v40i24.39071">Causality-Aware Efficient Exploration for Cooperative Multi-Agent Reinforcement Learning</a>) have been accepted by AAAI 2026!</div>
 </li>
 <li class="home-news__item">
   <time class="home-news__date" datetime="2025-09">Sep 2025</time>
-  <div class="home-news__body">Two papers (Parameter-Free Last-Iterate Convergence of Counterfactual Regret Minimization Algorithms, Multi-Agent Reinforcement Learning with Communication-Constrained Priors) have been accepted by NeurIPS 2025!</div>
+  <div class="home-news__body">Two papers (<a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/918c67cd7910578f1637beb56717f455-Abstract-Conference.html">Efficient Last-Iterate Convergence in Solving Extensive-Form Games</a>, <a href="https://papers.neurips.cc/paper_files/paper/2025/hash/e26502ce357ce3015e8778f0e85d4b39-Abstract-Conference.html">Multi-Agent Reinforcement Learning with Communication-Constrained Priors</a>) have been accepted by NeurIPS 2025!</div>
 </li>
 <li class="home-news__item">
   <time class="home-news__date" datetime="2025-05">May 2025</time>
-  <div class="home-news__body">Our paper (Reducing Variance of Stochastic Optimization for Approximating Nash Equilibria in Normal-Form Games) has been accepted by ICML 2025 as a Spotlight poster (top 2.6%)!</div>
+  <div class="home-news__body">Our paper (<a href="https://proceedings.mlr.press/v267/meng25a.html">Reducing Variance of Stochastic Optimization for Approximating Nash Equilibria in Normal-Form Games</a>) has been accepted by ICML 2025 as a Spotlight poster (top 2.6%)!</div>
 </li>
 <li class="home-news__item">
   <time class="home-news__date" datetime="2025-04">Apr 2025</time>
-  <div class="home-news__body">One paper (<a href="https://arxiv.org/abs/2502.15214">The Evolving Landscape of LLM- and VLM-Integrated Reinforcement Learning</a>) has been accepted by IJCAI 2025 Survey Track!</div>
+  <div class="home-news__body">One paper (<a href="https://ijcai.org/proceedings/2025/1181">The Evolving Landscape of LLM- and VLM-Integrated Reinforcement Learning</a>) has been accepted by IJCAI 2025 Survey Track!</div>
 </li>
 <li class="home-news__item">
   <time class="home-news__date" datetime="2025-01">Jan 2025</time>
-  <div class="home-news__body">Two papers (Towards Empowerment Gain through Causal Structure Learning in Model-Based RL, Causal Information Prioritization for Efficient Reinforcement Learning) have been accepted by ICLR 2025!</div>
+  <div class="home-news__body">Two papers (<a href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/c745bfa5b50544882938ff4f89ff26ac-Abstract-Conference.html">Towards Empowerment Gain through Causal Structure Learning in Model-Based Reinforcement Learning</a>, <a href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/baa41b7368408670c6a14e06a04420d9-Abstract-Conference.html">Causal Information Prioritization for Efficient Reinforcement Learning</a>) have been accepted by ICLR 2025!</div>
 </li>
 </ul>
 <h2 class="home-news__year">2024</h2>
 <ul class="home-news__list">
 <li class="home-news__item">
   <time class="home-news__date" datetime="2024-12">Dec 2024</time>
-  <div class="home-news__body">Two papers (Empowering Generalization for Deep Reinforcement Learning via Symbolic Planning, Taming Multi-Agent Reinforcement Learning with Estimator Variance Reduction) have been accepted by AAMAS 2025!</div>
+  <div class="home-news__body">Two papers (<a href="https://www.ifaamas.org/Proceedings/aamas2025/pdfs/p2801.pdf">Empowering Generalization for Deep Reinforcement Learning via Symbolic Planning</a>, <a href="https://www.ifaamas.org/Proceedings/aamas2025/pdfs/p1042.pdf">Taming Multi-Agent Reinforcement Learning with Estimator Variance Reduction</a>) have been accepted by AAMAS 2025!</div>
 </li>
 <li class="home-news__item">
   <time class="home-news__date" datetime="2024-11">Nov 2024</time>

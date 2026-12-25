@@ -23,7 +23,7 @@ author_profile: true
   <time class="talks-page__date" datetime="2026-10-19">Oct 19, 2026</time>
   <div class="talks-page__content">
     <h3 class="talks-page__title">The Evolution and Challenges of Reinforcement Learning in the Age of AI Agents</h3>
-    <p class="talks-page__detail">Workshop at the <a href="https://tianyuan.amss.ac.cn/about/">Tianyuan Center for International Exchange in Mathematics</a> (Kunming, China).</p>
+    <p class="talks-page__detail">Workshop at the Tianyuan Center for International Exchange in Mathematics (Kunming, China).</p>
   </div>
 </li>
 <li class="talks-page__item">
@@ -37,7 +37,7 @@ author_profile: true
   <time class="talks-page__date" datetime="2026-08-29">Aug 29, 2026</time>
   <div class="talks-page__content">
     <h3 class="talks-page__title">The Evolution and Challenges of Reinforcement Learning in the Age of AI Agents</h3>
-    <p class="talks-page__detail">AI Technology Forum on Data Communications (<span lang="zh-CN">网络天下·数据通信AI技术论坛</span>).</p>
+    <p class="talks-page__detail">Huawei AI Technology Forum on Data Communications (<span lang="zh-CN">华为网络天下·数据通信AI技术论坛</span>), Nanjing, China.</p>
   </div>
 </li>
 <li class="talks-page__item">
