@@ -22,6 +22,18 @@ I am currently serving as a reviewer for JMLR, TPAMI, TNNLS, TMLR, MACH, JMLC, I
 <h2 class="home-news__year">2026</h2>
 <ul class="home-news__list">
 <li class="home-news__item">
+  <time class="home-news__date" datetime="2026-12">Dec 2026</time>
+  <div class="home-news__body">AAMAS 2027 accepted two of our papers, one on <a href="#aamas-2027-assignment">dynamic weapon–target assignment</a> and the other on <a href="#aamas-2027-hear">HEAR for off-policy fine-tuning of LLMs</a>!</div>
+</li>
+<li class="home-news__item">
+  <time class="home-news__date" datetime="2026-11">Nov 2026</time>
+  <div class="home-news__body">Our work on <a href="#aaai-2027-flow">entropy regularization for continuous flow policies</a> was accepted for a poster presentation at AAAI 2027 in Montréal!</div>
+</li>
+<li class="home-news__item">
+  <time class="home-news__date" datetime="2026-09">Sep 2026</time>
+  <div class="home-news__body">DAI 2026 accepted our paper on <a href="#dai-2026-collaboration">improving collaboration in multi-agent reinforcement learning</a>!</div>
+</li>
+<li class="home-news__item">
   <time class="home-news__date" datetime="2026-08">Aug 2026</time>
   <div class="home-news__body">One paper (The Evolutionary Trajectory of Medical Multi-Agent Systems: A Survey) has been accepted by EMNLP 2026!</div>
 </li>
@@ -140,8 +152,25 @@ I am currently serving as a reviewer for JMLR, TPAMI, TNNLS, TMLR, MACH, JMLC, I
 </ul>
 </section>
 
-Publications (To be updated)
+Selected Publications
 ======
+
+## 2027
+
+<ol>
+  <li id="aamas-2027-assignment">Hierarchical Reinforcement Learning and Operations Research for Dynamic Weapon–Target Assignment. <a href="https://warwick.ac.uk/fac/sci/dcs/aamas2027/">AAMAS 2027</a> (accepted).</li>
+  <li id="aamas-2027-hear">HEAR: High-Entropy Guarded Agile Ratio Correction with Token Reuse for Off-Policy Reinforcement Fine-Tuning in LLMs. <a href="https://warwick.ac.uk/fac/sci/dcs/aamas2027/">AAMAS 2027</a> (accepted).</li>
+  <li id="aaai-2027-flow">Divergence-Driven Entropy Regularization for Continuous Flow Policies in Reinforcement Learning. <a href="https://aaai.org/conference/aaai/aaai-27/">AAAI 2027</a> (poster).</li>
+</ol>
+
+## 2026
+
+<ol>
+  <li id="dai-2026-collaboration">Improving Collaboration in Multi-Agent Reinforcement Learning via Limited Egoistic Altruism Preference. Guang Yang, <strong>Tianpei Yang</strong>, Qixin Long, Xingguo Chen, Yang Gao. <a href="https://adai.ai/dai/2026/accepted-papers.html">DAI 2026</a>.</li>
+</ol>
+
+## Earlier publications
+
 1. A Transfer Approach Using Graph Neural Networks in Deep Reinforcement Learning. **Tianpei Yang** et al. AAAI. 2024. [url](https://ojs.aaai.org/index.php/AAAI/article/view/29571)
    
 2. Portal: Automatic curricula generation for multiagent reinforcement learning. Jizhou Wu, Jianye Hao (Corresponding author), **Tianpei Yang*** (Corresponding author), Xiaotian Hao, Yan Zheng, Weixun Wang, Matthew E Taylor. AAAI. 2024. [url](https://ojs.aaai.org/index.php/AAAI/article/view/29524)
@@ -160,7 +189,5 @@ Publications (To be updated)
 
 9. Towards Efficient Detection and Optimal Response against Sophisticated Opponents. **Tianpei Yang** et al. IJCAI. 2019. [url](https://www.ijcai.org/proceedings/2019/88) 
 
-To be updated
-
-<a href="https://tianpeiyang.github.io/publications">more papers</a>
+[More publications]({{ site.baseurl }}/publications/)
 
