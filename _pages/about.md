@@ -23,15 +23,15 @@ I am currently serving as a reviewer for JMLR, TPAMI, TNNLS, TMLR, MACH, JMLC, I
 <ul class="home-news__list">
 <li class="home-news__item">
   <time class="home-news__date" datetime="2026-12">Dec 2026</time>
-  <div class="home-news__body">AAMAS 2027 accepted two of our papers, one on <a href="#aamas-2027-assignment">dynamic weapon–target assignment</a> and the other on <a href="#aamas-2027-hear">HEAR for off-policy fine-tuning of LLMs</a>!</div>
+  <div class="home-news__body">Two papers (Hierarchical Reinforcement Learning and Operations Research for Dynamic Weapon–Target Assignment, HEAR: High-Entropy Guarded Agile Ratio Correction with Token Reuse for Off-Policy Reinforcement Fine-Tuning in LLMs) have been accepted by AAMAS 2027!</div>
 </li>
 <li class="home-news__item">
   <time class="home-news__date" datetime="2026-11">Nov 2026</time>
-  <div class="home-news__body">Our work on <a href="#aaai-2027-flow">entropy regularization for continuous flow policies</a> was accepted for a poster presentation at AAAI 2027 in Montréal!</div>
+  <div class="home-news__body">One paper (Divergence-Driven Entropy Regularization for Continuous Flow Policies in Reinforcement Learning) has been accepted by AAAI 2027 for a poster presentation in Montréal!</div>
 </li>
 <li class="home-news__item">
   <time class="home-news__date" datetime="2026-09">Sep 2026</time>
-  <div class="home-news__body">DAI 2026 accepted our paper on <a href="#dai-2026-collaboration">improving collaboration in multi-agent reinforcement learning</a>!</div>
+  <div class="home-news__body">One paper (Improving Collaboration in Multi-Agent Reinforcement Learning via Limited Egoistic Altruism Preference) has been accepted by DAI 2026!</div>
 </li>
 <li class="home-news__item">
   <time class="home-news__date" datetime="2026-08">Aug 2026</time>
@@ -157,17 +157,15 @@ Selected Publications
 
 ## 2027
 
-<ol>
-  <li id="aamas-2027-assignment">Hierarchical Reinforcement Learning and Operations Research for Dynamic Weapon–Target Assignment. <a href="https://warwick.ac.uk/fac/sci/dcs/aamas2027/">AAMAS 2027</a> (accepted).</li>
-  <li id="aamas-2027-hear">HEAR: High-Entropy Guarded Agile Ratio Correction with Token Reuse for Off-Policy Reinforcement Fine-Tuning in LLMs. <a href="https://warwick.ac.uk/fac/sci/dcs/aamas2027/">AAMAS 2027</a> (accepted).</li>
-  <li id="aaai-2027-flow">Divergence-Driven Entropy Regularization for Continuous Flow Policies in Reinforcement Learning. <a href="https://aaai.org/conference/aaai/aaai-27/">AAAI 2027</a> (poster).</li>
-</ol>
+1. Hierarchical Reinforcement Learning and Operations Research for Dynamic Weapon–Target Assignment. AAMAS. 2027.
+
+2. HEAR: High-Entropy Guarded Agile Ratio Correction with Token Reuse for Off-Policy Reinforcement Fine-Tuning in LLMs. AAMAS. 2027.
+
+3. Divergence-Driven Entropy Regularization for Continuous Flow Policies in Reinforcement Learning. AAAI. 2027.
 
 ## 2026
 
-<ol>
-  <li id="dai-2026-collaboration">Improving Collaboration in Multi-Agent Reinforcement Learning via Limited Egoistic Altruism Preference. Guang Yang, <strong>Tianpei Yang</strong>, Qixin Long, Xingguo Chen, Yang Gao. <a href="https://adai.ai/dai/2026/accepted-papers.html">DAI 2026</a>.</li>
-</ol>
+1. Improving Collaboration in Multi-Agent Reinforcement Learning via Limited Egoistic Altruism Preference. Guang Yang, **Tianpei Yang**, Qixin Long, Xingguo Chen, Yang Gao. DAI. 2026.
 
 ## Earlier publications
 
