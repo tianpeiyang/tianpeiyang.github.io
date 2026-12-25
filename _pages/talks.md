@@ -30,7 +30,7 @@ author_profile: true
   <time class="talks-page__date" datetime="2026-09-20">Sep 20, 2026</time>
   <div class="talks-page__content">
     <h3 class="talks-page__title">The Evolution and Challenges of Reinforcement Learning in the Age of AI Agents</h3>
-    <p class="talks-page__detail">Intelligent Planning Subforum, 5th Forum on Intelligent Decision Making.</p>
+    <p class="talks-page__detail">Subforum on Multi-Agent Planning and Decision Making, 5th Forum on Intelligent Decision Making (Weihai, Shandong, China).</p>
   </div>
 </li>
 <li class="talks-page__item">
