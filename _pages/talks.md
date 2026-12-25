@@ -13,16 +13,44 @@ author_profile: true
 <h2 class="talks-page__heading" id="invited-talks">Invited Talks</h2>
 <ul class="talks-page__list">
 <li class="talks-page__item">
+  <time class="talks-page__date" datetime="2026-11-07">Nov 7, 2026</time>
+  <div class="talks-page__content">
+    <h3 class="talks-page__title">Game-Theoretic Decision Making and Medical Applications in the Age of AI Agents</h3>
+    <p class="talks-page__detail">Interdisciplinary AI Forum, 36th Conference on Circuits and Systems (Xi’an, China).</p>
+  </div>
+</li>
+<li class="talks-page__item">
+  <time class="talks-page__date" datetime="2026-10-19">Oct 19, 2026</time>
+  <div class="talks-page__content">
+    <h3 class="talks-page__title">The Evolution and Challenges of Reinforcement Learning in the Age of AI Agents</h3>
+    <p class="talks-page__detail">Workshop at the <a href="https://tianyuan.amss.ac.cn/about/">Tianyuan Center for International Exchange in Mathematics</a> (Kunming, China).</p>
+  </div>
+</li>
+<li class="talks-page__item">
+  <time class="talks-page__date" datetime="2026-09-20">Sep 20, 2026</time>
+  <div class="talks-page__content">
+    <h3 class="talks-page__title">The Evolution and Challenges of Reinforcement Learning in the Age of AI Agents</h3>
+    <p class="talks-page__detail">Intelligent Planning Subforum, 5th Forum on Intelligent Decision Making.</p>
+  </div>
+</li>
+<li class="talks-page__item">
+  <time class="talks-page__date" datetime="2026-08-29">Aug 29, 2026</time>
+  <div class="talks-page__content">
+    <h3 class="talks-page__title">The Evolution and Challenges of Reinforcement Learning in the Age of AI Agents</h3>
+    <p class="talks-page__detail">AI Technology Forum on Data Communications (<span lang="zh-CN">网络天下·数据通信AI技术论坛</span>).</p>
+  </div>
+</li>
+<li class="talks-page__item">
   <time class="talks-page__date" datetime="2026-07">July 2026</time>
   <div class="talks-page__content">
-    <h3 class="talks-page__title">The Evolving and Challenge of Reinforcement Learning in the Era of Agent</h3>
+    <h3 class="talks-page__title">The Evolution and Challenges of Reinforcement Learning in the Age of AI Agents</h3>
     <p class="talks-page__detail">I was invited to give a talk at CSIG Youth Scientist Conference 2026 (Kunming, China).</p>
   </div>
 </li>
 <li class="talks-page__item">
   <time class="talks-page__date" datetime="2026-03">March 2026</time>
   <div class="talks-page__content">
-    <h3 class="talks-page__title">The Evolving and Challenge of Reinforcement Learning in the Era of Agent</h3>
+    <h3 class="talks-page__title">The Evolution and Challenges of Reinforcement Learning in the Age of AI Agents</h3>
     <p class="talks-page__detail">I was invited to give a talk at CCDE 2026 (Suzhou, China).</p>
   </div>
 </li>
